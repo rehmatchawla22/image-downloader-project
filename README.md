@@ -44,8 +44,7 @@ Open your browser and visit:
 http://127.0.0.1:5000
 ## Screenshot
 Home Page
-![Home Page](screenshots/homepage.png)
+![Home Page](screenshot_homepage.png)
 
 
-![Home Page](screenshots/homepage.png)
 
